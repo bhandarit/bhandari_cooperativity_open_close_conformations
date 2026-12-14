@@ -8,6 +8,7 @@ Methods for the simulations of the chains are already described in our previous 
    - Helicity
    - End-to-end distance
    - Segmental helicity and distance
+The processed data are stored at Keeper Repository of Max Planck Institute as link given in addition information.
 
 2. Plotting and analysis using the provided codes for:
    - Helicity profiles
