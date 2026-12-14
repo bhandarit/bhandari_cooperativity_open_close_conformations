@@ -1,2 +1,17 @@
 # bhandari_cooperativity_open_close_conformations
-This include the code extracting data from trajectory and plot/analysis for the study of segmental cooperativity and open-close conformational switchning
+
+This repository includes the codes for extracting data from simulation trajectories and plotting/analysis for the study of segmental cooperativity and open–close conformational switching.
+
+Methods for the simulations of the chains are already described in our previous method paper.
+
+1. Extract datasets using the provided codes for:
+   - Helicity
+   - End-to-end distance
+   - Segmental helicity and distance
+
+2. Plotting and analysis using the provided codes for:
+   - Helicity profiles
+   - Scaling relations
+   - PCA plots
+   - Helicity–distance relationships
+   - Correlation plots
